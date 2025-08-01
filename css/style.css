@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    max-width: 1080px;
+
+}
+header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    border-bottom: 1px solid #000;
+    padding: 20px 10px;
+}
+ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+
+}
+li{
+    border-radius: 5px;
+    border: 1px solid #000;
+    padding: 5px 10px;
+}
+.navResponsif{
+    display: none;
+}
+.navPic{
+    width: 30px;
+}
+.menu {
+    display: none;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.menu.show {
+    display: block;
+}
+
+.navResponsif {
+    position: relative;
+}
+
+.navPic {
+    width: 40px;
+    cursor: pointer;
+}
+.myProfile{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0 20px;
+    border-bottom: #000 solid 1px;
+}
+.profilePic{
+    width: 200px;
+    border-radius: 20px;
+}
+.protofolio{
+    padding: 0 20px;
+    margin-top: 20px;
+}
+.projects{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+}
+.project{
+    background-color: beige;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.project img{
+    width: 200px;
+    border-radius: 20px;
+}
+.link{
+    padding: 5px 12px;
+    border-radius: 5px;
+    margin: 10px 0;
+    background-color: thistle;
+    color: #000;
+    border: none;
+}
+a{
+    text-decoration: none;
+    color: #000;
+}
+.link:hover{
+    background-color: bisque;
+    color: #fff;
+}
+.contact{
+    padding: 0 20px;
+    margin: 20px 0;
+}
+.contactForm{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 400px;
+}
+.output{
+    width: 500px;
+    height: 200px;
+    border: #000 solid 1px;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: beige;
+}
+
+@media (max-width: 680px) {
+    .navResponsif{
+        display: block;
+    }
+    .leftText{
+        text-align: center;
+    }
+    li{
+        display: none;
+    }
+    .contactForm{
+        flex-direction: column;
+    }
+    .form{
+        width: 100%;
+    }
+    .output{
+        width: 100%;
+    }
+}

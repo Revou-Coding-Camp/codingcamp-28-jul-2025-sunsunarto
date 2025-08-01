@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="" alt="logo">
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>My profile</li>
+                <li>Portofolio</li>
+                <li>Contact</li>
+            </ul>
+            <div class="navResponsif">
+                <img class="navPic" src="https://icon-library.com/images/navigation-bar-icon/navigation-bar-icon-18.jpg" alt="" onclick="showMenu()">
+                <ul class="menu">
+                    <li>Home</li>
+                    <li>My profile</li>
+                    <li>Portofolio</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+        </nav>
+        
+    </header>
+    <main>
+        <section class="myProfile">
+            <div class="leftText">
+                <h1>Hello, welcome to my simple website</h1>
+                <h5>
+                    This is my website<br/>
+                    My name is <span class="name">Sunaryo</span><br/>
+                    i'm now grade 11 at SMK Tri Ratna, Jakarta Barat.<br/>
+                    my Hobbies are playing games, watching and Coding.
+                </h5>
+            </div>
+            <div class="right">
+                <img class="profilePic" src="https://sunaryo-portfoilo.vercel.app/assets/WhatsApp_Image_2025-03-25_at_10.25.43_4df92cc5-removebg-preview-TtqqUwqy.png" alt="">
+            </div>
+        </section>
+        <section class="protofolio">
+            <h1>My Portofolio</h1>
+            <div class="projects">
+                <div class="project">
+                    <h2>Project 1</h2>
+                    <img src="https://sunaryo-portfoilo.vercel.app/assets/Screenshot%202025-03-27%20101644-Bk9PRr-Y.png" alt="">
+                    <button class="link"><a href="https://quiz-16-sunaryo.vercel.app/">link</a></button>
+                </div>
+                <div class="project">
+                    <img src="" alt="">
+                    <h2>Project 2</h2>
+                    <img src="https://sunaryo-portfoilo.vercel.app/assets/Screenshot%202025-03-27%20105058-h4ZdV6FC.png" alt="">
+                    <button class="link"><a href="https://projekbi-3i6x.vercel.app/">link</a></button>
+                </div>
+                <div class="project">
+                    <h2>Project 3</h2>
+                    <img src="https://sunaryo-portfoilo.vercel.app/assets/Screenshot%202025-03-27%20110325-a3II2T_T.png" alt="">
+                    <button class="link"><a href="https://dessert-shop-part-2.vercel.app/">link</a></button>
+                </div>
+                <div class="project">
+                    <h2>Project 4</h2>
+                    <img src="https://sunaryo-portfoilo.vercel.app/assets/Screenshot%202025-03-27%20112937-B7nhT-On.png" alt="">
+                    <button class="link"><a href="https://post-management-app-939m.vercel.app/">link</a></button>
+                </div>
+                <div class="project">
+                    <h2>Project 5</h2>
+                    <img src="https://sunaryo-portfoilo.vercel.app/assets/Screenshot%202025-03-27%20113854-C0hkZpOO.png" alt="">
+                    <button class="link"><a href="https://user-authentication-system-ten.vercel.app/">link</a></button>
+                </div>
+            </div>
+        </section>
+        <section class="contact">
+            <h1 class="contact">Contact</h1>
+            <div class="contactForm">
+                <form class="form" onsubmit="sendContact(event)">
+                    <input type="text" name="name" placeholder="Name">
+                    <input type="email" name="email" placeholder="Email">
+                    <input type="text" name="subject" placeholder="Subject">
+                    <textarea name="message" placeholder="Message"></textarea>
+                    <button type="submit">Send</button>
+                </form>
+                <div class="output">
+                    <p> massage:</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <footer>
+        <p>Copyright &copy; 2025 Sunaryo</p>
+    </footer>
+</body>
+</html>
